@@ -253,4 +253,6 @@ This changes the i915 VBT `hdmi_max_data_rate` field only. It does not apply to 
 
 Not affiliated with any laptop vendor or Intel. This pokes firmware data and bootloader config; run it at your own risk (it might void your warranty). It is hardware-dependent: on some boards the higher modes simply won't display because the traces can't carry them, which is a legitimate outcome rather than a bug. As far as anyone knows nothing here can over-volt or damage hardware (a too-high clock fails to link rather than damaging silicon), but treat that as a reason to expect safety rather than a guarantee. I take no responsibility for what happens to your machine. If you can't read the code and recover the laptop by hand, don't run it.
 
+Also adding the note that this was mostly done with help of LLM so.. Although i have done the best i can to test out and verify the claims and figure out any bugs i cant be sure thus you can do PR request if any issues you find and fixed or issue tab for something more specific. :3 - Astoko
+
 MIT, no warranty. See [LICENSE](LICENSE).
