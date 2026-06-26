@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Editor / OS
+*.swp
+*~
+.DS_Store
+
+# vbt-unlock runtime artifacts (only if you point --workdir at the repo;
+# the default workdir is /var/lib/vbt-unlock and stays out of the tree)
+vbt_orig.bin
+vbt_patched.bin
+*.decode.txt
+state.json
+vbt-unlock.log
+vbt-soak/
